@@ -12,3 +12,13 @@ button {margin-top: 18px;
   color: white;
   border: none;
   border-radius: 6px;}
+
+li {
+  list-style: none;
+  background-color: #1f3260;
+  margin: 6px 0;
+  padding: 8px 12px;
+  border-radius: 6px;
+  color: #f1f1f1;
+
+}

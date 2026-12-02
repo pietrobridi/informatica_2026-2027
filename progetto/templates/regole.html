@@ -1,0 +1,21 @@
+<html>
+<head>
+
+<meta charset="utf-8">
+<link rel="stylesheet" href="{{ url_for('static', filename='stile.css') }}">
+</head>
+
+<body> 
+<h1 style="text-align: center;">regole di wordle</h1> 
+
+<h2> Osserva i colori: Dopo ogni tentativo, le caselle cambiano colore per darti degli indizi:</h2>
+<ul class="lista-puntata">
+  <li ><span style="color: green;">Verde:</span> La lettera è nella parola ed è nella posizione giusta.</li>
+  <li><span style="color: yellow;">Giallo:</span> La lettera è nella parola, ma in una posizione sbagliata.</li>
+  <li><span style="color: gray;">Grigio:</span> La lettera non è presente nella parola.</li>
+</ul>
+
+<h1 style="text-align: center;"> <a href="{{ url_for('wordle') }}">tornare al gioco </a></h1> 
+
+</body>
+</html>
