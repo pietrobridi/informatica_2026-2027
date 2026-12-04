@@ -13,6 +13,7 @@ def wordle ():
 def regole ():
     return render_template("regole.html")
 
+
 if __name__== "__main__":
     app.run(debug=True)
 

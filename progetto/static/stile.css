@@ -4,6 +4,8 @@ h1 {color: blue;}
 
 h2 {color: rgb(3, 3, 146);}
 
+h6{color: rgb(3, 3, 146);}
+
 p {color: red;}
 
 button {margin-top: 18px;
@@ -22,6 +24,7 @@ li {
   color: #f1f1f1;
 
 }
+
 .sidebar {
 
   position: fixed;

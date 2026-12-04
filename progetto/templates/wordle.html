@@ -1,22 +1,6 @@
-<!DOCTYPE html>
-<html lang="it">
-<head>
-  <meta charset="utf-8">
-  <title>Indovina la parola</title>
-  <link rel="stylesheet" href="{{ url_for('static', filename='stile.css') }}">
-</head>
-<body>
-
-  <nav class="sidebar">
-    <h3>Menu</h3>
-    <ul>
-      <li><a href="{{ url_for('regole') }}">Regole</a></li>
-      <li><a href="#">Classifica</a></li>
-      <li><a href="#">Statistiche</a></li>
-      <li><a href="#">Nuova partita</a></li>
-    </ul>
-  </nav>
-
+{% extends "base.html" %}
+  {% block titolo %}<title>Indovina la parola</title>{% endblock %}
+  {% block contenuto %}
   <main class="contenuto">
     <h1 style="text-align: center;">indovina la parola</h1>
 
@@ -33,6 +17,4 @@
       <p>Hai inserito la lettera: <strong id="anteprima-lettera1"></strong></p>
     </form>
   </main>
-
-</body>
-</html>
+  {% endblock %}

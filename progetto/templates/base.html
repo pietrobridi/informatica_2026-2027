@@ -1,0 +1,20 @@
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  {% block titolo %}{% endblock %}
+  <link rel="stylesheet" href="{{ url_for('static', filename='stile.css') }}">
+</head>
+<body>
+<nav class="sidebar">
+<h3>Menu</h3>
+    <ul>
+      <li><a href="#">Classifica</a></li>
+      <li><a href="#">Statistiche</a></li>
+      <li><a href="#">Nuova partita</a></li>
+      <li><a href="{{ url_for('wordle') }}">gioco</a></li>
+      <li><a href="{{ url_for('regole') }}">regole</a></li>
+    </ul>
+</nav>
+{% block contenuto %}{% endblock %}
+</body>
+</html>

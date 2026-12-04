@@ -1,23 +1,8 @@
-<html>
-<head>
+{% extends "base.html" %}
+  {% block titolo %}<h1 style="text-align: center;">regole di wordle</h1> {% endblock %}
+  {% block contenuto %}
 
-<meta charset="utf-8">
-<link rel="stylesheet" href="{{ url_for('static', filename='stile.css') }}">
-</head>
-
-<body> 
-<nav class="sidebar">
-<h3>Menu</h3>
-    <ul>
-      <li><a href="#">Classifica</a></li>
-      <li><a href="#">Statistiche</a></li>
-      <li><a href="#">Nuova partita</a></li>
-      <li><a href="{{ url_for('wordle') }}">gioco</a></li>
-    </ul>
-</nav>
-<h1 style="text-align: center;">regole di wordle</h1> 
-
-<h2> Osserva i colori: Dopo ogni tentativo, le caselle cambiano colore per darti degli indizi:</h2>
+<h2 style="text-align: center;"> Osserva i colori: Dopo ogni tentativo, le caselle cambiano colore per darti degli indizi:</h2>
 <ul class="lista-puntata contenuto">
   <li ><span style="color: green;">Verde:</span> La lettera è nella parola ed è nella posizione giusta.</li>
   <li><span style="color: yellow;">Giallo:</span> La lettera è nella parola, ma in una posizione sbagliata.</li>
@@ -25,6 +10,4 @@
 </ul>
 
 <h1 style="text-align: center;"> <a href="{{ url_for('wordle') }}">tornare al gioco </a></h1> 
-
-</body>
-</html>
+  {% endblock %}
