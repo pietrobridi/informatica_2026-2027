@@ -1,0 +1,7 @@
+{% extends "base.html" %}
+  {% block titolo %}<title>Indovina la parola</title>{% endblock %}
+  {% block contenuto %}
+<h2>Ciao, {{ nome }}!</h2>
+<p>Il server ha ricevuto il tuo nome.</p>
+
+ {% endblock %}

@@ -1,4 +1,5 @@
-from flask import Flask, render_template 
+from flask import Flask, request , render_template
+
 app=Flask(__name__)
 
 @app.route("/")
@@ -12,6 +13,11 @@ def wordle ():
 @app.route("/regole")
 def regole ():
     return render_template("regole.html")
+
+@app.route("/saluta")
+def saluta():
+    nome = request.form["nome"]
+    return render_template("nickname.html", nome=nome)
 
 
 if __name__== "__main__":
